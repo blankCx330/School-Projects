@@ -53,7 +53,7 @@ public class LoginWindow extends JFrame {
                 this.dispose();
             } else if (authResult == 2) {
                 JOptionPane.showMessageDialog(this, "用户登录成功！");
-                new UserWindow();
+                new UserWindow(username);
                 this.dispose();
             } else {
                 JOptionPane.showMessageDialog(this, "用户名或密码错误，请重试。");
